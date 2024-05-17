@@ -5,10 +5,10 @@
   "scripts": {
     "preinstall": "npx only-allow pnpm",
     "prepare": "is-ci || husky",
-    "dev": "pnpm run develop",
+    "dev": "node init && pnpm run develop",
     "develop": "astro dev",
-    "start": "astro dev",
-    "build": "astro check && astro build",
+    "start": "node init && astro dev",
+    "build": "node init && astro check && astro build",
     "preview": "wrangler pages dev ./dist",
     "astro": "astro",
     "format": "prettier . --write --cache && eslint . --cache --fix",
@@ -22,7 +22,7 @@
   "dependencies": {
     "@astrojs/check": "^0.5.10",
     "@astrojs/cloudflare": "^9.2.0",
-    "@astrojs/starlight": "^0.21.2",
+    "@astrojs/starlight": "^0.23.0",
     "astro": "^4.5.12",
     "typescript": "^5.4.3"
   },
