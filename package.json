@@ -5,10 +5,10 @@
   "scripts": {
     "preinstall": "npx only-allow pnpm",
     "prepare": "is-ci || husky",
-    "dev": "pnpm run develop",
+    "dev": "node init && pnpm run develop",
     "develop": "astro dev",
-    "start": "astro dev",
-    "build": "astro check && astro build",
+    "start": "node init && astro dev",
+    "build": "node init && astro check && astro build",
     "preview": "wrangler pages dev ./dist",
     "astro": "astro",
     "format": "prettier . --write --cache && eslint . --cache --fix",
